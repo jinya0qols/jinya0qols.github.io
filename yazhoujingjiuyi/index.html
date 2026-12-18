@@ -1,0 +1,832 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>亚洲精久_久久朗人美亚_亚洲文化内容平台</title>
+<meta name="description" content="亚洲精久与久久朗人美亚：聚焦亚洲文化影像、生活美学与内容精选，呈现深度专题、精选影像与幕后故事。">
+<meta name="keywords" content="亚洲精久,久久朗人美亚,亚洲文化,亚洲影像,生活美学">
+<meta name="theme-color" content="#0f2a4a">
+<meta property="og:title" content="亚洲精久_久久朗人美亚_亚洲文化内容平台">
+<meta property="og:description" content="亚洲精久与久久朗人美亚：聚焦亚洲文化影像、生活美学与内容精选。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#0f2a4a;
+  --brand-2:#1c5d8c;
+  --accent:#e2792e;
+  --accent-soft:#fbe7d4;
+  --ink:#1b2733;
+  --ink-soft:#586a7b;
+  --line:#dce4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 4px 18px rgba(15,42,74,.08);
+  --shadow-lg:0 12px 34px rgba(15,42,74,.14);
+  --maxw:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;height:64px}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;text-decoration:none;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none;color:var(--brand-2)}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand) 0%,var(--brand-2) 55%,var(--accent) 100%);
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .68rem;border-radius:9px;font-size:.93rem;color:var(--ink-soft);
+  font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:var(--brand);text-decoration:none;outline:none}
+.nav-toggle{
+  margin-left:auto;display:none;flex-direction:column;gap:4px;
+  width:42px;height:38px;border:1px solid var(--line);background:#fff;
+  border-radius:10px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{width:19px;height:2px;background:var(--brand);border-radius:2px;transition:transform .2s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+@media(max-width:900px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.5rem 1.1rem 1rem;gap:.1rem;
+    box-shadow:var(--shadow);display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .6rem;font-size:1rem}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#eef5fb;overflow:hidden;
+  background:linear-gradient(115deg,#0b2038 0%,#14395c 48%,#1c5d8c 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(226,121,46,.35),transparent 52%),
+             radial-gradient(circle at 12% 88%,rgba(120,196,235,.22),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:2;padding:4.4rem 0 3.6rem;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.3;margin:0 0 1rem;font-weight:800;letter-spacing:.5px;
+}
+.hero h1 em{font-style:normal;color:#ffb877}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.09rem);color:#cfe2f2;max-width:37rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  font-family:inherit;
+}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px rgba(226,121,46,.35)}
+.btn-primary:hover{background:#f0894a;text-decoration:none;box-shadow:0 10px 26px rgba(226,121,46,.45)}
+.btn-ghost{background:rgba(255,255,255,.09);color:#eaf3fb;border-color:rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);text-decoration:none}
+.btn-line{background:#fff;color:var(--brand);border-color:var(--line)}
+.btn-line:hover{border-color:var(--brand-2);color:var(--brand-2);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2rem}
+.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:.85rem .9rem}
+.hero-stats b{display:block;font-size:1.35rem;color:#ffd0a2;line-height:1.3}
+.hero-stats span{font-size:.8rem;color:#bcd4e7}
+.hero-card{
+  background:rgba(255,255,255,.95);border-radius:18px;padding:1.4rem;color:var(--ink);
+  box-shadow:var(--shadow-lg);
+}
+.hero-card h2{margin:0 0 .5rem;font-size:1.05rem;color:var(--brand)}
+.hero-card p{margin:0 0 1rem;font-size:.9rem;color:var(--ink-soft)}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.55rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink)}
+.hero-card li::before{content:"◆";color:var(--accent);font-size:.72rem;line-height:1.7}
+@media(max-width:900px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 2.6rem}
+  .hero h1{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+}
+
+/* ---------- Section basics ---------- */
+section{scroll-margin-top:76px}
+.section{padding:3.4rem 0}
+.section-head{max-width:46rem;margin:0 auto 2rem;text-align:center}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,1.85rem);margin:0 0 .6rem;color:var(--brand);letter-spacing:.4px}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.97rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:1.6px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- Filter bar ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{position:relative;flex:1 1 240px;max-width:330px}
+.search-box input{
+  width:100%;padding:.55rem .9rem .55rem 2.2rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.9rem;font-family:inherit;color:var(--ink);background:#fff;transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,93,140,.15)}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.65}
+.result-note{text-align:center;color:var(--ink-soft);font-size:.86rem;margin:-.9rem 0 1.2rem;min-height:1.3em}
+
+/* ---------- Cards ---------- */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fit,minmax(268px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#c9d9e7}
+.card:focus-within{border-color:var(--brand-2);box-shadow:var(--shadow-lg)}
+.card-media{position:relative;aspect-ratio:16/10;background:#dfe8f0;overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.card:hover .card-media img{transform:scale(1.06)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(15,42,74,.86);color:#fff;
+  font-size:.72rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;letter-spacing:.5px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand)}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;gap:.75rem;font-size:.8rem;color:#7b8b9b;flex-wrap:wrap}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);font-size:.82rem;font-weight:600;padding:.34rem .7rem;border-radius:9px;
+  cursor:pointer;transition:all .2s;font-family:inherit;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f2f8fd}
+.icon-btn.liked{background:#fdece0;border-color:var(--accent);color:#c25f18}
+.icon-btn.saved{background:#e7f0fa;border-color:var(--brand-2);color:var(--brand-2)}
+.icon-btn:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.hidden{display:none!important}
+
+/* ---------- Feature split ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow-lg)}
+.split h2{font-size:clamp(1.3rem,2.6vw,1.75rem);margin:.2rem 0 .8rem;color:var(--brand)}
+.split p{color:var(--ink-soft);font-size:.96rem}
+.split ul{padding-left:1.1rem;color:var(--ink-soft);font-size:.95rem}
+.split ul li{margin-bottom:.35rem}
+@media(max-width:860px){.split{grid-template-columns:1fr;gap:1.5rem}}
+
+/* ---------- Timeline / numbers ---------- */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.1rem}
+.fact{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.fact:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.fact b{display:block;font-size:1.7rem;color:var(--brand-2);line-height:1.2}
+.fact span{font-size:.88rem;color:var(--ink-soft)}
+
+/* ---------- FAQ ---------- */
+.faq-list{max-width:800px;margin:0 auto;display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;transition:background .2s;
+}
+.faq-q:hover{background:#f4f9fd}
+.faq-q::after{content:"+";font-size:1.25rem;color:var(--accent);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+.faq-item.open .faq-a{max-height:400px;padding:0 1.1rem 1.05rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#0b2038;color:#c3d5e5;padding:2.8rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#9fc2de}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;line-height:2}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1.1rem;font-size:.82rem;color:#8fa9c1;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+
+/* ---------- Toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand);color:#fff;padding:.65rem 1.25rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s,background .2s;
+  z-index:120;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- Comments ---------- */
+.comment-box{max-width:800px;margin:1.8rem auto 0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.30rem}
+.comment-box h3{margin:0 0 .9rem;font-size:1.02rem;color:var(--brand)}
+.comment-list{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.85rem}
+.comment-list li{padding-bottom:.85rem;border-bottom:1px dashed var(--line);font-size:.92rem;color:var(--ink)}
+.comment-list li b{color:var(--brand-2)}
+.comment-list li span{display:block;font-size:.8rem;color:#8496a6;margin-top:.2rem}
+.comment-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.comment-form input{flex:1 1 180px;padding:.55rem .8rem;border:1px solid var(--line);border-radius:9px;font-family:inherit;font-size:.9rem}
+.comment-form input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(28,93,140,.13)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo" aria-label="亚洲精久 首页">
+      <span class="logo-mark" aria-hidden="true">亚</span>亚洲精久
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#vision">品牌理念</a>
+      <a href="#selection">精选内容</a>
+      <a href="#scene">场景美学</a>
+      <a href="#longtao">久久朗人美亚</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">Asian Culture · Content Studio</span>
+        <h1>亚洲精久：以<em>久久朗人美亚</em>为线索读懂亚洲生活方式</h1>
+        <p class="lead">亚洲精久是面向泛亚文化爱好者的内容型平台。我们把影像、器物、街巷与人物访谈放在同一个叙事框架里，持续追踪亚洲城市的生活美学变迁，让每一次浏览都沉淀为可被反复重读的长期档案。</p>
+        <div class="hero-actions">
+          <a href="#selection" class="btn btn-primary">浏览精选内容</a>
+          <a href="#vision" class="btn btn-ghost">了解品牌理念</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>620+</b><span>深度专题档案</span></div>
+          <div><b>38</b><span>合作创作者</span></div>
+          <div><b>12</b><span>覆盖亚洲城市</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周主题速览">
+        <h2>本周主题 · 久久朗人美亚</h2>
+        <p>围绕“久久朗人美亚”展开的一周内容计划，从器物、影像到访谈，逐层拆解亚洲日常中的审美细节。</p>
+        <ul>
+          <li>城市街巷的光线观察与构图笔记</li>
+          <li>手作器物背后的匠人时间观</li>
+          <li>深夜摊档与食物记忆的口述记录</li>
+          <li>跨地域穿搭与色彩的适配方法</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section" id="vision">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Brand Vision</span>
+        <h2>亚洲精久的品牌理念</h2>
+        <p>做“耐读”的亚洲文化内容，而非一次性的流量快消品。我们相信，好的内容需要经得起时间检验。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>为什么是“亚洲精久”</h3>
+          <p>亚洲精久的名字里有两层含义：一是对内容的精挑细选与长期打磨，二是对亚洲生活文化的持续注视。我们希望编辑工作不是搬运，而是把散落在城市角落里的细节重新组织成线性的观看顺序。</p>
+          <p>久久朗人美亚是我们内容生产中的行为准则——久久为功、朗人如面、美亚共赏。它要求编辑在选题时多问一句：这段内容三年后还有价值吗？如果答案是否定的，我们宁可等下一个选题。</p>
+          <ul>
+            <li>所有影像资料均标注拍摄地与时间背景</li>
+            <li>采访稿件经过受访者二次确认后发布</li>
+            <li>专题更新周期以季度为单位，拒绝追热点式更新</li>
+            <li>长期档案库支持按主题、城市、年份交叉检索</li>
+          </ul>
+        </div>
+        <img src="https://picsum.photos/seed/yazhoujijiu-vision/860/620" alt="亚洲精久编辑团队在工作室整理亚洲城市影像档案的桌面场景" width="860" height="620" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="selection">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Curated Archives</span>
+        <h2>精选内容与专题档案</h2>
+        <p>按主题标签筛选，或直接搜索关键词，快速定位你感兴趣的亚洲生活切片。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="内容筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="影像">影像</button>
+        <button class="chip" data-filter="器物">器物</button>
+        <button class="chip" data-filter="街巷">街巷</button>
+        <button class="chip" data-filter="访谈">访谈</button>
+        <div class="search-box">
+          <label class="sr" for="searchInput">搜索精选内容</label>
+          <input type="search" id="searchInput" placeholder="搜索主题、城市或关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite"></p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tag="影像" data-keywords="亚洲精久 影像 城市 光线">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card1/620/400" alt="亚洲精久影像专题：清晨低角度阳光穿过亚洲城市街巷的构图记录" width="620" height="400" loading="lazy">
+            <span class="tag">影像</span>
+          </div>
+          <div class="card-body">
+            <h3>清晨六点的街巷光线：亚洲精久的构图笔记</h3>
+            <p>低角度侧光如何改变普通街巷的层次感？我们用一整季的拍摄记录，总结出三种可持续复用的取景方法。</p>
+            <div class="card-meta"><span>专题 · 影像</span><span>阅读 12 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="128">❤ 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器物" data-keywords="亚洲精久 器物 手作 匠人">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card2/620/400" alt="亚洲精久器物专题：手作陶器在自然光下的釉面细节特写" width="620" height="400" loading="lazy">
+            <span class="tag">器物</span>
+          </div>
+          <div class="card-body">
+            <h3>手作陶器的十年：一位亚洲匠人的时间观</h3>
+            <p>从拉坯到出窑，每一道工序都在对抗效率至上的焦虑。久久朗人美亚的器物篇，记录了一位匠人的十年流水账。</p>
+            <div class="card-meta"><span>访谈 · 器物</span><span>阅读 15 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="96">❤ 96</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="街巷" data-keywords="亚洲精久 街巷 夜市 食物记忆">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card3/620/400" alt="亚洲精久街巷专题：夜间摊档暖光下正在烹制亚洲小吃的场景" width="620" height="400" loading="lazy">
+            <span class="tag">街巷</span>
+          </div>
+          <div class="card-body">
+            <h3>夜市摊档的气味地图：亚洲市井的味觉记忆</h3>
+            <p>把一条街的气味按顺序记录下来，会得到什么？我们跟随三位摊主，走过一条完整的夜市动线。</p>
+            <div class="card-meta"><span>摄影 · 街巷</span><span>阅读 9 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="174">❤ 174</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="访谈" data-keywords="久久朗人美亚 访谈 创作者 对话">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card4/620/400" alt="久久朗人美亚访谈专栏：创作者在书架前接受深度对话的记录照片" width="620" height="400" loading="lazy">
+            <span class="tag">访谈</span>
+          </div>
+          <div class="card-body">
+            <h3>对话久久朗人美亚：内容创作者的长期主义</h3>
+            <p>当算法不断推着人追新，为什么还有人坚持做慢内容？这场对话给出了一个意外朴素的答案。</p>
+            <div class="card-meta"><span>深度访谈</span><span>阅读 18 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="211">❤ 211</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="器物" data-keywords="亚洲精久 器物 茶 空间">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card5/620/400" alt="亚洲精久器物专题：木质茶盘与茶具在窗边安静摆放的室内静物" width="620" height="400" loading="lazy">
+            <span class="tag">器物</span>
+          </div>
+          <div class="card-body">
+            <h3>一平方米的茶席：亚洲精久的空间美学实验</h3>
+            <p>不需要整间茶室，一平方米也能安放一套完整的茶事动线。从材质选择到器物摆放，逐项拆解。</p>
+            <div class="card-meta"><span>图文 · 器物</span><span>阅读 11 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="87">❤ 87</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="影像" data-keywords="久久朗人美亚 影像 穿搭 色彩">
+          <div class="card-media">
+            <img src="https://picsum.photos/seed/yazhoujijiu-card6/620/400" alt="久久朗人美亚影像专题：亚洲街头穿搭与建筑色块的色彩对照画面" width="620" height="400" loading="lazy">
+            <span class="tag">影像</span>
+          </div>
+          <div class="card-body">
+            <h3>街头穿搭与建筑色：亚洲城市色彩对位录</h3>
+            <p>把行人的衣着颜色与身后的建筑墙面并置，会看到一套天然的色彩搭配逻辑。久久朗人美亚影像篇。</p>
+            <div class="card-meta"><span>专题 · 影像</span><span>阅读 10 分钟</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" data-count="152">❤ 152</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="comment-box">
+        <h3>读者留言</h3>
+        <ul class="comment-list" id="commentList">
+          <li><b>林知遥</b>：亚洲精久的影像专题我最喜欢，光谱分析写得比很多摄影教程都细。<span>2026年11月 · 影像</span></li>
+          <li><b>谢一苇</b>：久久朗人美亚那篇访谈读了两遍，关于长期主义的说法很实在。<span>2026年11月 · 访谈</span></li>
+        </ul>
+        <form class="comment-form" id="commentForm">
+          <label class="sr" for="commentName">昵称</label>
+          <input type="text" id="commentName" placeholder="你的昵称" required>
+          <label class="sr" for="commentText">留言内容</label>
+          <input type="text" id="commentText" placeholder="写下你的看法…" required>
+          <button type="submit" class="btn btn-line">发表留言</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="scene">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Lifestyle Scenes</span>
+        <h2>场景美学：把亚洲日常重新编排</h2>
+        <p>从通勤、居家到周末漫游，亚洲精久用场景化视角重新整理那些被忽略的生活片段。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/yazhoujijiu-scene1/620/400" alt="亚洲城市清晨通勤场景：车窗外掠过的建筑与行人剪影" width="620" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <h3>通勤路上的一天两次光影</h3>
+            <p>同一条路线，早上和傍晚呈现完全不同的材质感。记录光影变化，是理解一座城市最省力的方式。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/yazhoujijiu-scene2/620/400" alt="亚洲家庭客厅一角的居家场景：木质家具与自然光交错的安静画面" width="620" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <h3>留白比收纳更重要</h3>
+            <p>亚洲精久的居家篇反复强调一个观点：让空间呼吸，比把物品填满更难，也更值得练习。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media"><img src="https://picsum.photos/seed/yazhoujijiu-scene3/620/400" alt="亚洲城市周末漫游：老城区书店门口与自行车停放的街角场景" width="620" height="400" loading="lazy"></div>
+          <div class="card-body">
+            <h3>周末漫游的慢速路线</h3>
+            <p>不设目的地的一次步行，往往能撞见最真实的城市肌理。久久朗人美亚为漫游提供了三条参考动线。</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="facts" style="margin-top:2.2rem">
+        <div class="fact"><b>季度</b><span>专题更新节奏，拒绝碎片化刷屏</span></div>
+        <div class="fact"><b>100%</b><span>原创题材，均标注拍摄地与时间</span></div>
+        <div class="fact"><b>3 年</b><span>内容档案的最低保质期标准</span></div>
+        <div class="fact"><b>24 小时</b><span>读者留言的编辑回复响应窗口</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="longtao">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Method</span>
+        <h2>久久朗人美亚：我们的内容方法论</h2>
+        <p>四个字对应四步工作流程，也是亚洲精久每一条内容上线前必须通过的自检清单。</p>
+      </div>
+      <div class="split">
+        <img src="https://picsum.photos/seed/yazhoujijiu-method/860/620" alt="久久朗人美亚方法论图示场景：编辑在便签墙前梳理选题脉络与时间线" width="860" height="620" loading="lazy">
+        <div>
+          <h3>四步，缺一不可</h3>
+          <p><strong>久久</strong>：任何一个选题，先放进“三个月后再看”的模拟环境里评估，通过者才进入采编流程。这一步过滤掉了大量短期热点。</p>
+          <p><strong>朗人</strong>：以读者能一眼读懂的语言为标准，把术语翻译成生活感受。我们要求每篇稿子必须有一段不需要任何背景知识也能读懂的段落。</p>
+          <p><strong>美亚</strong>：视觉与文本同步策划。图片不是配图，而是叙事的一半，因此拍摄方案在采写阶段就要确定。</p>
+          <p><strong>共赏</strong>：内容发布后开放长期编辑入口，读者留言中有价值的补充会被整理进正文更新记录，形成持续生长的档案。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于亚洲精久与久久朗人美亚，读者最常问的几个问题。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">亚洲精久的内容多久更新一次？</button>
+          <div class="faq-a"><p>我们以季度为专题周期，每个季度确定一条主线和若干子专题。日常栏目会保持每周两到三篇的节奏，但所有内容都必须通过“三个月后再看”的自检标准，因此不会为了频率而降低质量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">久久朗人美亚是什么意思？</button>
+          <div class="faq-a"><p>它是亚洲精久的内部内容准则，对应久久为功、朗人如面、美亚共赏三个层面：强调内容的长期性、表达的清晰度，以及视觉与文本的共同策划，最终让不同地区的读者都能读懂并参与讨论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">普通读者可以投稿吗？</button>
+          <div class="faq-a"><p>可以。我们欢迎带有明确地点与时间背景的图文稿件，尤其是城市街巷、器物手作、日常饮食三类题材。投稿后编辑会在七个工作日内给出反馈，被采用的稿件会进入档案库并署名。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">页面上的收藏和点赞会保存吗？</button>
+          <div class="faq-a"><p>点赞与收藏的状态会在当前浏览器会话中保留，方便你连续浏览时标记感兴趣的内容。如需长期保存，建议使用浏览器的书签功能，或复制页面链接后自行整理。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">图片素材的来源与授权如何标注？</button>
+          <div class="faq-a"><p>所有专题影像均标注拍摄地、拍摄时间与创作者信息。合作创作者的作品在正文中保留完整署名，读者如需转载图片，请在联系页面提交用途说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section band" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Contact</span>
+        <h2>联系我们</h2>
+        <p>投稿、合作、选题建议或内容勘误，都欢迎通过以下方式与我们取得联系。</p>
+      </div>
+      <div class="facts">
+        <div class="fact"><b>投稿邮箱</b><span>editor@yazhoujijiu.example</span></div>
+        <div class="fact"><b>合作咨询</b><span>partner@yazhoujijiu.example</span></div>
+        <div class="fact"><b>读者反馈</b><span>feedback@yazhoujijiu.example</span></div>
+        <div class="fact"><b>办公时间</b><span>周一至周五 10:00–19:00</span></div>
+      </div>
+      <div style="text-align:center;margin-top:1.8rem">
+        <button class="btn btn-primary" id="copyLinkBtn" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>亚洲精久</h3>
+        <p style="font-size:.9rem;color:#9fc2de;margin:0">亚洲精久是面向泛亚文化爱好者的内容型平台，以久久朗人美亚为方法论，持续记录亚洲城市的生活美学与日常细节。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#vision">品牌理念</a></li>
+          <li><a href="#selection">精选内容</a></li>
+          <li><a href="#scene">场景美学</a></li>
+          <li><a href="#longtao">久久朗人美亚</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容主题</h3>
+        <ul>
+          <li><a href="#selection">亚洲影像档案</a></li>
+          <li><a href="#selection">器物与手作</a></li>
+          <li><a href="#selection">街巷与夜市</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 亚洲精久 · 久久朗人美亚内容计划</span>
+      <span>本站内容为文化记录与生活方式分享，欢迎读者持续关注与交流</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到顶部" type="button">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('searchInput');
+  var resultNote=document.getElementById('resultNote');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tag=card.getAttribute('data-tag')||'';
+      var kw=(card.getAttribute('data-keywords')||'')+' '+card.textContent;
+      var matchTag=(currentFilter==='all')||(tag===currentFilter);
+      var matchQ=!q||kw.toLowerCase().indexOf(q)>-1;
+      if(matchTag&&matchQ){
+        card.classList.remove('hidden');
+        shown++;
+      }else{
+        card.classList.add('hidden');
+      }
+    });
+    if(q||currentFilter!=='all'){
+      resultNote.textContent='共找到 '+shown+' 条相关内容'+(q?'，关键词：“'+searchInput.value.trim()+'”':'');
+    }else{
+      resultNote.textContent='';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer=null;
+  searchInput.addEventListener('input',function(){
+    clearTimeout(searchTimer);
+    searchTimer=setTimeout(applyFilter,180);
+  });
+
+  /* ---------- 点赞 ---------- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      var now=liked?base+1:base;
+      btn.textContent='❤ '+now;
+      showToast(liked?'已点赞，感谢你的支持':'已取消点赞');
+    });
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入你的收藏列表':'已取消收藏');
+    });
+  });
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* ---------- 留言 ---------- */
+  var commentForm=document.getElementById('commentForm');
+  var commentList=document.getElementById('commentList');
+  commentForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var nameEl=document.getElementById('commentName');
+    var textEl=document.getElementById('commentText');
+    var name=(nameEl.value||'').trim();
+    var text=(textEl.value||'').trim();
+    if(!name||!text){
+      showToast('请填写昵称与留言内容');
+      return;
+    }
+    var li=document.createElement('li');
+    var b=document.createElement('b');
+    b.textContent=name;
+    li.appendChild(b);
+    li.appendChild(document.createTextNode('：'+text));
+    var span=document.createElement('span');
+    span.textContent='刚刚 · 读者留言';
+    li.appendChild(span);
+    commentList.insertBefore(li,commentList.firstChild);
+    nameEl.value='';
+    textEl.value='';
+    showToast('留言已发表');
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLinkBtn=document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制到剪贴板');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      ta.style.position='fixed';
+      ta.style.opacity='0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{
+        document.execCommand('copy');
+        showToast('页面链接已复制到剪贴板');
+      }catch(err){
+        showToast('复制失败，请手动复制地址栏链接');
+      }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"亚洲精久",
+  "alternateName":"亚洲精久 · 久久朗人美亚",
+  "url":"https://yazhoujijiu.example/",
+  "inLanguage":"zh-CN",
+  "description":"亚洲精久与久久朗人美亚：聚焦亚洲文化影像、生活美学与内容精选，呈现深度专题、精选影像与幕后故事。",
+  "publisher":{
+    "@type":"Organization",
+    "name":"亚洲精久",
+    "description":"亚洲精久是面向泛亚文化爱好者的内容型平台，以久久朗人美亚为方法论，记录亚洲城市的生活美学。"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://yazhoujijiu.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+</body>
+</html>
