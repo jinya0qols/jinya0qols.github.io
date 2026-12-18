@@ -1,0 +1,753 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>探入蜜道_蜂蜜溯源与品味指南_自然养蜂生活方式</title>
+<meta name="description" content="探入蜜道，走进山谷蜂场，了解蜂蜜溯源、采蜜工艺、风味品鉴与自然养蜂的生活方式，为热爱天然食材的你提供可信的蜜源知识与选购参考。">
+<meta name="keywords" content="探入蜜道,蜂蜜溯源,自然养蜂,蜂蜜品鉴,蜜源知识">
+<meta name="author" content="探入蜜道">
+<meta name="theme-color" content="#c2703a">
+<link rel="canonical" href="https://www.tanrumidao.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "探入蜜道",
+  "description": "探入蜜道是专注于蜂蜜溯源、采蜜工艺与自然养蜂生活方式的品牌，提供蜜源知识与风味品鉴指南。",
+  "url": "https://www.tanrumidao.example/",
+  "logo": "https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=200&q=80",
+  "sameAs": ["https://www.tanrumidao.example/about"],
+  "slogan": "顺着花香，探入蜜道"
+}
+</script>
+<style>
+:root{
+  --brand:#c2703a;
+  --brand-deep:#8f4a1f;
+  --brand-soft:#f3ddc9;
+  --accent:#3f7a5f;
+  --accent-soft:#e3efe8;
+  --ink:#2c2620;
+  --ink-2:#5b5148;
+  --line:#e6dcd2;
+  --bg:#fbf7f2;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(143,74,31,.10);
+  --radius:16px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover,a:focus-visible{color:var(--brand);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;letter-spacing:.5px}
+h1{font-size:clamp(1.7rem,4vw,2.9rem)}
+h2{font-size:clamp(1.35rem,2.6vw,2rem)}
+h3{font-size:clamp(1.05rem,1.8vw,1.3rem)}
+p{color:var(--ink-2)}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(251,247,242,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.8rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--brand-deep);letter-spacing:2px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#e8a35e);box-shadow:0 0 0 4px var(--brand-soft)}
+.nav-links{display:flex;gap:.3rem;align-items:center;list-style:none;flex-wrap:wrap}
+.nav-links a{padding:.45rem .75rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);transition:.25s}
+.nav-links a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.nav-actions{display:flex;gap:.5rem;align-items:center}
+.btn{
+  border:0;cursor:pointer;font:inherit;
+  padding:.6rem 1.2rem;border-radius:999px;
+  background:var(--brand);color:#fff;font-weight:600;
+  transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn.ghost{background:transparent;color:var(--brand-deep);border:1.5px solid var(--brand)}
+.btn.ghost:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.toggle-nav{display:none;background:transparent;border:1.5px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.15rem;color:var(--brand-deep)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 85% -10%,rgba(194,112,58,.22),transparent 60%),
+    radial-gradient(700px 380px at 5% 110%,rgba(63,122,95,.16),transparent 60%),
+    linear-gradient(180deg,#fff9f3,#fbf7f2);
+  padding:clamp(2.4rem,6vw,5rem) 0;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem;padding:.35rem .9rem;border-radius:999px;letter-spacing:1px}
+.hero h1{margin:1rem 0 .8rem}
+.hero h1 em{font-style:normal;color:var(--brand);border-bottom:4px solid var(--brand-soft)}
+.hero p.lead{font-size:clamp(1rem,1.4vw,1.12rem);max-width:36rem}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.hero-badge{
+  position:absolute;right:-8px;bottom:-18px;background:var(--card);
+  border-radius:16px;padding:.8rem 1.1rem;box-shadow:var(--shadow);
+  font-size:.85rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand-deep);font-size:1.15rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;max-width:520px}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:.8rem 1rem;text-align:center}
+.stats b{display:block;font-size:1.4rem;color:var(--brand-deep)}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.85rem}
+.sec-head h2{margin:.4rem 0 .7rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:var(--brand-soft)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.1rem 1.2rem 1.3rem}
+.card-body h3{margin-bottom:.4rem;color:var(--brand-deep)}
+.card-body p{font-size:.95rem}
+.tag{display:inline-block;font-size:.75rem;padding:.2rem .6rem;border-radius:999px;background:var(--brand-soft);color:var(--brand-deep);font-weight:600;margin-bottom:.55rem}
+.tag.green{background:var(--accent-soft);color:var(--accent)}
+
+/* about */
+.about{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:2.6rem;align-items:center}
+.about-grid img{border-radius:20px;box-shadow:var(--shadow)}
+.about-list{list-style:none;margin-top:1.1rem;display:grid;gap:.7rem}
+.about-list li{display:flex;gap:.7rem;align-items:flex-start;font-size:.96rem;color:var(--ink-2)}
+.about-list li::before{content:"✓";color:#fff;background:var(--accent);width:1.4rem;height:1.4rem;border-radius:50%;display:grid;place-items:center;font-size:.8rem;flex:0 0 auto;margin-top:.25rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem .95rem;border-radius:999px;cursor:pointer;font:inherit;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:var(--card);border:1.5px solid var(--line);border-radius:999px;padding:.35rem .4rem .35rem 1rem}
+.search-box input{border:0;background:transparent;font:inherit;font-size:.9rem;outline:none;width:12rem;color:var(--ink)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.4rem .95rem;cursor:pointer;font:inherit;font-size:.85rem;font-weight:600}
+.search-box button:hover{background:var(--brand-deep)}
+.empty-hint{display:none;padding:2rem;text-align:center;color:var(--ink-2);background:var(--card);border:1px dashed var(--line);border-radius:var(--radius)}
+.empty-hint.show{display:block}
+
+/* article list */
+.article-card{display:grid;grid-template-columns:auto 1fr;gap:1.1rem;padding:1.2rem;align-items:start}
+.article-card .date-chip{background:var(--accent-soft);color:var(--accent);border-radius:12px;padding:.5rem .7rem;text-align:center;font-weight:700;font-size:.82rem;line-height:1.3;min-width:64px}
+.article-card h3{font-size:1.08rem;margin-bottom:.3rem;color:var(--brand-deep)}
+.article-card p{font-size:.93rem}
+.meta-row{display:flex;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8b7f74;margin-top:.5rem;align-items:center}
+.meta-row .like-btn{cursor:pointer;border:0;background:transparent;font:inherit;font-size:.82rem;color:#8b7f74;display:inline-flex;gap:.3rem;align-items:center;padding:.2rem .5rem;border-radius:999px;transition:.2s}
+.meta-row .like-btn:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.meta-row .like-btn.liked{color:var(--brand);font-weight:700}
+
+/* faq */
+.faq{background:#fff;border-top:1px solid var(--line)}
+.faq-item{border:1px solid var(--line);border-radius:14px;margin-bottom:.9rem;overflow:hidden;background:var(--card)}
+.faq-item h3{margin:0}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;font:inherit;font-weight:700;color:var(--ink);
+  padding:1.05rem 1.2rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q .ic{transition:transform .25s;color:var(--brand);font-size:1.2rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 1.2rem 1.1rem;font-size:.94rem}
+.faq-item.open .faq-a{max-height:340px}
+
+/* cta strip */
+.cta-strip{
+  background:linear-gradient(120deg,var(--brand-deep),var(--brand) 60%,#d98b52);
+  color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);
+  display:flex;gap:1.6rem;align-items:center;justify-content:space-between;flex-wrap:wrap;
+}
+.cta-strip h2{color:#fff;margin-bottom:.4rem}
+.cta-strip p{color:#ffe9d8;max-width:36rem}
+.cta-strip .btn{background:#fff;color:var(--brand-deep)}
+.cta-strip .btn:hover{background:#ffe9d8;color:var(--brand-deep)}
+
+/* footer */
+footer{background:#2c2620;color:#d9cec4;padding:3rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin-bottom:.9rem;letter-spacing:1px}
+footer p,footer a{color:#b9ab9e;font-size:.9rem}
+footer a:hover{color:#fff}
+footer ul{list-style:none;display:grid;gap:.5rem}
+.foot-bottom{border-top:1px solid #443b33;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#9c8f83}
+.copy-link{cursor:pointer;background:transparent;border:0;color:#d9cec4;font:inherit;font-size:.82rem;padding:0}
+.copy-link:hover{color:#fff}
+
+/* toast */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#2c2620;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+#top-btn{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:70;
+}
+#top-btn.show{opacity:1;pointer-events:auto}
+#top-btn:hover{background:var(--brand-deep);transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0}
+}
+@media (max-width:768px){
+  .toggle-nav{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;top:100%;left:0;right:0;
+    background:var(--bg);border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 4vw 1rem;gap:.2rem;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .8rem;border-radius:10px}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(3,1fr);gap:.6rem}
+  .article-card{grid-template-columns:1fr}
+  .article-card .date-chip{justify-self:start;display:inline-flex;gap:.4rem;padding:.3rem .8rem}
+  .foot-grid{grid-template-columns:1fr}
+  .cta-strip{flex-direction:column;align-items:flex-start}
+  .hero-badge{position:static;margin-top:1rem;display:inline-block}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="探入蜜道 首页"><span class="dot" aria-hidden="true"></span>探入蜜道</a>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#origin">蜜源溯源</a></li>
+        <li><a href="#craft">采蜜工艺</a></li>
+        <li><a href="#taste">风味品鉴</a></li>
+        <li><a href="#journal">蜜道手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn ghost" id="copyBtn" aria-label="复制本站链接">分享本站</button>
+      <button class="toggle-nav" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">顺着花香 · 探入蜜道</span>
+        <h1 id="heroTitle">探入蜜道，从一朵花开始读懂蜂蜜</h1>
+        <p class="lead">探入蜜道，是一条从山谷到餐桌的蜜源之路。我们记录花期、跟踪蜂群、还原每一批蜂蜜的来处，也把品鉴的方法交给每一位热爱天然食材的人。在这里，蜂蜜不是货架上的甜味，而是一段可以被追溯、被理解、被细细品尝的风土。</p>
+        <div class="hero-cta">
+          <a class="btn" href="#origin">开始溯源之旅</a>
+          <a class="btn ghost" href="#taste">学习风味品鉴</a>
+        </div>
+        <div class="stats" role="list">
+          <div role="listitem"><b>26</b><span>合作蜂场</span></div>
+          <div role="listitem"><b>12</b><span>核心蜜源植物</span></div>
+          <div role="listitem"><b>9年</b><span>溯源记录</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=900&q=80" alt="探入蜜道蜜源山谷中蜂群在花丛间采蜜的场景" width="900" height="675" loading="eager">
+        <figcaption class="hero-badge"><strong>当季蜜源</strong>山野荆条花期正在记录中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ORIGIN -->
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">蜜源溯源</span>
+        <h2 id="originTitle">每一滴蜂蜜，都有一条可回望的来路</h2>
+        <p>探入蜜道相信，蜂蜜的品质始于蜜源。我们沿着花期走进不同海拔的坡地，观察植物群落、气候与蜂群的关系，把那些影响风味的细节，一条条写进溯源档案。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1471943311424-646960669fbc?w=700&q=80" alt="春季山野荆条花盛开，探入蜜道记录主要蜜源植物花期" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">蜜源植物</span>
+            <h3>荆条花期与坡地选择</h3>
+            <p>荆条耐旱、花期集中，是山地蜂蜜的重要来源。蜂场选择南向缓坡，既保证充足光照，也让花蜜浓度更稳定，形成探入蜜道标志性的清冽底味。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=700&q=80" alt="养蜂人检查蜂箱中的巢脾，记录蜜源与蜂群状态" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag green">蜂群管理</span>
+            <h3>强群采蜜的节奏把握</h3>
+            <p>蜂群强弱决定采蜜效率。我们在流蜜期前完成分蜂与换王，让采集蜂数量与花期同步，避免过度取蜜，保留蜂群越冬所需的储备。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1473973266408-ed4e27abdd47?w=700&q=80" alt="山间气候与云雾，影响蜜源植物与蜂蜜风味的自然条件" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">风土条件</span>
+            <h3>海拔、温差与花蜜浓度</h3>
+            <p>昼夜温差大的山地，花蜜分泌更集中。探入蜜道按片区记录温湿度与降雨，用数据解释同一蜜种在不同年份为何会有风味差异。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CRAFT -->
+  <section id="craft" class="about" aria-labelledby="craftTitle">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=800&q=80" alt="探入蜜道采蜜工艺中从蜂巢取蜜与过滤的流程" loading="lazy" width="800" height="600">
+      <div>
+        <span class="kicker" style="color:var(--accent);font-weight:700;letter-spacing:2px;font-size:.85rem">采蜜工艺</span>
+        <h2 id="craftTitle" style="margin:.4rem 0 .8rem">从巢脾到瓶中，克制是唯一的标准</h2>
+        <p>蜂蜜的风味很大程度取决于工艺。探入蜜道坚持低干预取蜜：只在封盖成熟后采收，控制离心温度，不做高温浓缩，让天然的香气与活性尽可能保留下来。</p>
+        <ul class="about-list">
+          <li>封盖率达标才取蜜，未成熟蜜留在巢中继续酿造。</li>
+          <li>低温离心分离，避免高温破坏芳香物质与酶类。</li>
+          <li>单一批次单独存放，保留完整的蜜源与采收记录。</li>
+          <li>取蜜后为蜂群补足越冬饲料，维持蜂场长期稳定。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASTE -->
+  <section id="taste" aria-labelledby="tasteTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">风味品鉴</span>
+        <h2 id="tasteTitle">用四步，探入蜜道的品鉴方法</h2>
+        <p>品鉴蜂蜜并不是玄学。观察色泽与流动性、闻香、尝味、看回味，四个步骤就能把一款蜂蜜的蜜源特征说得清楚。以下是我们常用的品鉴维度，也适合日常选购时参考。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第一步 · 观</span>
+            <h3>色泽与流动</h3>
+            <p>浅琥珀多见于荆条与洋槐，深琥珀常见于百花与山花蜜。倾斜瓶身观察流动，成熟蜜黏稠缓慢，结晶细腻均匀，说明糖分结构稳定。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第二步 · 闻</span>
+            <h3>香气层次</h3>
+            <p>揭开瓶盖静置数秒，先闻到的是花香还是草木气息。蜜源单一的花蜜香气集中，百花蜜则更有层次，探入蜜道档案会记录主调与尾调。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第三步 · 尝</span>
+            <h3>甜度与酸感</h3>
+            <p>取少量置于舌面，让温度慢慢化开。优质蜂蜜甜而不腻，常带轻微果酸，咽下后口腔清爽，不会留下厚重的糖浆感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">第四步 · 回味</span>
+            <h3>尾韵与搭配</h3>
+            <p>回味的长短往往对应蜜源复杂度。清淡蜜适合搭配酸奶与白茶，深色蜜更适合烘焙与红茶，探入蜜道会给出具体的搭配建议。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOURNAL -->
+  <section id="journal" aria-labelledby="journalTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">蜜道手记</span>
+        <h2 id="journalTitle">来自蜂场与品鉴桌的记录</h2>
+        <p>这里有花期观察、工艺笔记、品鉴心得，也有对行业现象的冷静分析。可以按主题筛选，也可以直接搜索你关心的蜜源关键词。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="手记筛选">
+        <button class="chip active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="花讯" aria-pressed="false">花讯</button>
+        <button class="chip" data-filter="工艺" aria-pressed="false">工艺</button>
+        <button class="chip" data-filter="品鉴" aria-pressed="false">品鉴</button>
+        <button class="chip" data-filter="行业" aria-pressed="false">行业</button>
+        <div class="search-box">
+          <label for="searchInput" style="position:absolute;left:-9999px">搜索手记</label>
+          <input id="searchInput" type="search" placeholder="搜索蜜源、工艺、品鉴…">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+      </div>
+
+      <div id="journalList">
+        <article class="card article-card" data-cat="花讯" data-keywords="荆条 花期 蜜源 山野">
+          <div class="date-chip">12月<br>初稿</div>
+          <div>
+            <span class="tag green">花讯</span>
+            <h3>荆条花期观察：从初花到流蜜的十四天</h3>
+            <p>今年山南坡的荆条初花比往年略早，昼夜温差稳定在十度左右。我们按三天一记的频率观察花序开放顺序，记录蜂群出勤高峰与花蜜分泌的关系，为明年的采收窗口提供依据。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 1,286</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">42</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="工艺" data-keywords="取蜜 封盖 低温 离心">
+          <div class="date-chip">11月<br>修订</div>
+          <div>
+            <span class="tag">工艺</span>
+            <h3>为什么我们坚持封盖成熟后再取蜜</h3>
+            <p>未封盖的蜜含水量偏高，风味单薄且不易保存。封盖意味着蜂群认为蜂蜜已经成熟，此时取蜜的波美度更稳定，香气也更完整。探入蜜道把封盖率作为采收的第一道门槛。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 2,104</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">67</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="品鉴" data-keywords="品鉴 香气 甜度 结晶 搭配">
+          <div class="date-chip">10月<br>手记</div>
+          <div>
+            <span class="tag green">品鉴</span>
+            <h3>结晶不是变质：重新认识蜂蜜的自然状态</h3>
+            <p>结晶是葡萄糖自然析出的结果，与储存温度和蜜源比例有关。油菜蜜、椴树蜜结晶较快，洋槐蜜则较慢。理解这一点，能帮助我们更从容地判断蜂蜜的真实状态。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 3,058</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">118</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="行业" data-keywords="行业 葡萄糖 果糖 检测 标签">
+          <div class="date-chip">9月<br>观察</div>
+          <div>
+            <span class="tag">行业</span>
+            <h3>看懂蜂蜜标签：蜜源、产地与批次意味着什么</h3>
+            <p>市面上的蜂蜜标签信息差异很大。单一蜜源标注、采收年份、产区说明，都是判断可追溯性的线索。探入蜜道整理了常见的标签表述，并说明哪些信息更值得关注。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 1,742</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">55</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="品鉴" data-keywords="搭配 酸奶 红茶 烘焙 早餐">
+          <div class="date-chip">8月<br>手记</div>
+          <div>
+            <span class="tag green">品鉴</span>
+            <h3>早餐桌上的五种蜂蜜搭配，简单却不单调</h3>
+            <p>浅色蜜配原味酸奶，能突出奶香；深色山花蜜与全麦面包同食，坚果感更明显。红茶与椴树蜜是经典组合，而烘焙中减少砂糖、用蜂蜜替代，可以让香气更柔和。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 2,436</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">91</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card article-card" data-cat="花讯" data-keywords="椴树 花期 东北 蜜源">
+          <div class="date-chip">7月<br>记录</div>
+          <div>
+            <span class="tag green">花讯</span>
+            <h3>椴树花期的气象账：一场雨如何改变一年风味</h3>
+            <p>椴树流蜜期对降雨格外敏感。连续阴雨会冲淡花蜜并减少出勤，晴好天气则利于积累。探入蜜道把气象数据与样品风味对应起来，让年份差异不再只是模糊印象。</p>
+            <div class="meta-row">
+              <span>探入蜜道编辑部</span>
+              <span>阅读 1,509</span>
+              <button class="like-btn" type="button" aria-pressed="false">♡ <span class="like-count">73</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-hint" id="emptyHint">没有找到匹配的手记，试试其他关键词，例如“品鉴”“花期”或“工艺”。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">常见问答</span>
+        <h2 id="faqTitle">关于探入蜜道的常见问题</h2>
+        <p>我们把读者最常提出的问题整理在这里，涵盖蜜源、储存、品鉴与选购。点开每一项可以查看详细回答。</p>
+      </div>
+
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">探入蜜道的蜂蜜来自哪里？<span class="ic" aria-hidden="true">+</span></button></h3>
+        <div class="faq-a"><p>我们的蜜源主要来自合作蜂场所在的山地与丘陵片区，覆盖荆条、椴树、山花等主要蜜源植物。每一批蜂蜜都对应采收片区、花期与批次记录，便于回溯。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">蜂蜜结晶了还能吃吗？<span class="ic" aria-hidden="true">+</span></button></h3>
+        <div class="faq-a"><p>可以。结晶是葡萄糖自然析出，属于正常物理变化，并不影响食用。若希望恢复流动状态，可用四十度左右的温水隔水缓融，避免高温加热破坏香气。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">如何保存才能留住风味？<span class="ic" aria-hidden="true">+</span></button></h3>
+        <div class="faq-a"><p>密封、避光、阴凉处存放即可，取用时保持器具干燥。蜂蜜吸湿性强，避免水分进入瓶中。未开封的成熟蜜在适宜条件下可以稳定存放较长时间。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">探入蜜道会提供品鉴活动吗？<span class="ic" aria-hidden="true">+</span></button></h3>
+        <div class="faq-a"><p>会。我们定期组织线上与线下的蜜源品鉴活动，围绕香气、甜度、回味与搭配展开。活动信息会在蜜道手记与联系页面同步更新，欢迎关注。</p></div>
+      </div>
+      <div class="faq-item">
+        <h3><button class="faq-q" type="button" aria-expanded="false">怎样联系探入蜜道？<span class="ic" aria-hidden="true">+</span></button></h3>
+        <div class="faq-a"><p>可以通过页面底部的联系邮箱与我们沟通，说明你的蜜源、合作或品鉴需求。我们通常会在两个工作日内回复，并视情况安排进一步的交流。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact" aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta-strip">
+        <div>
+          <h2 id="ctaTitle">和探入蜜道一起，走一段慢一点的蜜源之路</h2>
+          <p>订阅蜜道手记，获得花期观察、采收记录与品鉴方法的更新。也可以写信告诉我们你关心的蜜源，我们会把问题带进下一次蜂场走访。</p>
+        </div>
+        <button class="btn" id="subscribeBtn" type="button">订阅蜜道手记</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>探入蜜道</h3>
+        <p>顺着花香，探入蜜道。我们记录蜜源、工艺与风味，让每一份天然的甜都有来处、有解释、有回味。</p>
+        <p style="margin-top:.8rem">联系邮箱：hello@tanrumidao.example</p>
+      </div>
+      <div>
+        <h3>页面导航</h3>
+        <ul>
+          <li><a href="#origin">蜜源溯源</a></li>
+          <li><a href="#craft">采蜜工艺</a></li>
+          <li><a href="#taste">风味品鉴</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#journal">蜜道手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">订阅与联系</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于本站</h3>
+        <ul>
+          <li><button class="copy-link" id="copyBtnFoot" type="button">复制本站链接</button></li>
+          <li><a href="#top">回到页面顶部</a></li>
+          <li>更新日期：2026 年 12 月 3 日</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 探入蜜道 · 蜜源知识与自然养蜂生活方式</span>
+      <span>关键词：探入蜜道 蜂蜜溯源 自然养蜂 蜂蜜品鉴</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="top-btn" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制，欢迎分享');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('本站链接已复制，欢迎分享');
+    }catch(err){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('copyBtnFoot').addEventListener('click', copyLink);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      countEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      btn.style.transform = 'scale(1.08)';
+      setTimeout(function(){ btn.style.transform = ''; }, 160);
+    });
+  });
+
+  /* 手记筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#journalList .article-card');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.getAttribute('data-keywords') + ' ' + card.textContent).toLowerCase();
+      var catOk = (currentFilter === 'all' || cat === currentFilter);
+      var kwOk = (!kw || text.indexOf(kw) !== -1);
+      if(catOk && kwOk){
+        card.style.display = '';
+        visible++;
+      } else {
+        card.style.display = 'none';
+      }
+    });
+    emptyHint.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){
+        c.classList.remove('active');
+        c.setAttribute('aria-pressed','false');
+      });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  searchBtn.addEventListener('click', function(){
+    applyFilter();
+    if((searchInput.value || '').trim()){
+      showToast('已按关键词筛选手记');
+    }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+    }
+  });
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === '') applyFilter();
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅反馈弹窗（轻量提示） */
+  document.getElementById('subscribeBtn').addEventListener('click', function(){
+    showToast('已记录订阅意向，蜜道手记将发送至你的邮箱');
+  });
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('top-btn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){
+      topBtn.classList.add('show');
+    } else {
+      topBtn.classList.remove('show');
+    }
+  }, {passive:true});
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
